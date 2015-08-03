@@ -1,7 +1,7 @@
 It is possible to customize the look and feel of the Explorer without editing its code.
 
 ## Before you start, be sure that:
-* The canadensys-explorer repository is [forked](https://help.github.com/articles/fork-a-repo).
+* The explorer repository is [forked](https://help.github.com/articles/fork-a-repo).
 * The sources are setup, the tests and build targets are working properly according to the [SourceSetup](SourceSetup) page.
 * You have (or you are ready to acquire) some very basic skills in [Freemarker](http://freemarker.org/), HTML and CSS.
 
