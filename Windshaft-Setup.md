@@ -41,8 +41,5 @@ sudo apt-get install pkg-config libcairo2-dev libjpeg8-dev libgif-dev
 
 From the folder you want to install node.js applications:
 ```bash
-npm install redis
-npm install underscore
-npm install semver
 npm install windshaft
 ```
