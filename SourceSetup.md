@@ -1,7 +1,7 @@
 ## The project
 Checkout the code:
 ```bash
-git clone git@github.com:Canadensys/canadensys-explorer.git
+git clone git@github.com:WingLongitude/explorer.git
 ```
 
 ## Gradle
