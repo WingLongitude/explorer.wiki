@@ -25,8 +25,9 @@ NPM (Node Package Manager) is used to download and install node.js applications 
 sudo apt-get install npm
 ```
 
+## Required tools
 ```
-sudo apt-get install build-essential
+sudo apt-get install git build-essential
 ```
 
 ## Redis
