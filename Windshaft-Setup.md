@@ -12,18 +12,15 @@ sudo apt-get install libmapnik-dev
 ```
 
 ## Node.js
-Tested with node.js version 0.10.21.
+Tested with node.js version 0.10
 
 Windshaft relies on Node.js and since they are both under rapid development it is a good idea to use a version manager. We strongly advise use of [NVM](https://github.com/creationix/nvm) (Node Version Manager).
 ```bash
-nvm install 0.10.21
+nvm install 0.10
 ```
 
-## NPM
-NPM (Node Package Manager) is used to download and install node.js applications and dependencies.
-```bash
-sudo apt-get install npm
-```
+NVM should automatically install the right NPM (Node Package Manager).
+
 
 ## Required tools
 ```
