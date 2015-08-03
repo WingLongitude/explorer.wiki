@@ -1,4 +1,4 @@
-The tile server used by the Explorer to render all the points is Windshaft.
+The tile server used by the Explorer to render all the points is [Windshaft](https://github.com/CartoDB/Windshaft).
 
 ## Mapnik
 
