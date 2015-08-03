@@ -4,8 +4,8 @@ This guide will explain the steps to install the Explorer on your own server. Sa
 In order to properly install the Explorer, you must install and configure the following software:
 ## Core system
 * [Apache Server 2.2](http://httpd.apache.org/)
-* [Tomcat 6](http://tomcat.apache.org/)
-* [Postgresql 9.1](http://www.postgresql.org/)
+* [Tomcat 7](http://tomcat.apache.org/)
+* [Postgresql 9.3](http://www.postgresql.org/)
 * [Postgis 2.1](http://postgis.net/)
 
 ## Map support
