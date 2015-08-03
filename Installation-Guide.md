@@ -21,9 +21,7 @@ Tested with node.js version **0.10.21**.
 See how to setup the source code in the [Source setup](SourceSetup) section.
 
 ## Database setup
-For complete procedure, please refer to [PostgreSQL Setup](https://github.com/Canadensys/canadensys-explorer/wiki/PostgreSQL-Setup) section.
-
-Database scripts are available in the [liger-data-access](https://github.com/WingLongitude/liger-data-access/tree/master/src/main/resources/script/occurrence) project.
+For complete procedure, please refer to [PostgreSQL Setup](https://github.com/WingLongitude/liger-data-access/wiki/PostgreSQL-Setup) section of the 'liger-data-access' project.
 
 ## Configurations
 1. Create the file `config/production/portal-config.properties` based on the `portal-config.properties.example` file.
