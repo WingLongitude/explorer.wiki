@@ -18,7 +18,7 @@ Tested with node.js version **0.10.21**.
 
 # Explorer setup
 ## Source
-See how to setup the source code in the [Source setup](https://github.com/Canadensys/canadensys-explorer/wiki/SourceSetup) section.
+See how to setup the source code in the [Source setup](SourceSetup) section.
 
 ## Database setup
 For complete procedure, please refer to [PostgreSQL Setup](https://github.com/Canadensys/canadensys-explorer/wiki/PostgreSQL-Setup) section.
@@ -36,5 +36,5 @@ Database scripts are available in the [liger-data-access](https://github.com/Win
 1. Start the application : `# node node_modules/windshaft/node_modules/tile-server.js`
 
 # Add data
-The Explorer was built to work with data inserted by the [canadensys-harvester](https://github.com/Canadensys/canadensys-harvester) tool. The Explorer will work regardless the tool used to import the data as long as the database schema and rules are respected.
-If you are confident about your data there is an alternative. You can use the [DarwinCoreArchive2SQL](http://code.google.com/p/canadensys/wiki/dwca2sql) tool to transfer you DarwinCore archive into the `occurrence_raw` table but you will have to write a simple program to fill the `occurrence` table. All the methods are available in the [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access/) project to load the raw model and save the occurrence model.
+The Explorer was built to work with data inserted by the [lontra-harvester](https://github.com/WingLongitude/lontra-harvester) tool. The Explorer will work regardless the tool used to import the data as long as the database schema and rules are respected.
+If you are confident about your data there is an alternative. You can use the [DarwinCoreArchive2SQL](http://code.google.com/p/canadensys/wiki/dwca2sql) tool to transfer you DarwinCore archive into the `occurrence_raw` table but you will have to write a simple program to fill the `occurrence` table. All the methods are available in the [liger-data-access](https://github.com/WingLongitude/liger-data-access/) project to load the raw model and save the occurrence model.
