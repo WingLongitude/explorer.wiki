@@ -9,10 +9,10 @@ In order to properly install the Explorer, you must install and configure the fo
 * [Postgis 2.1](http://postgis.net/)
 
 ## Map support
-* [Windshaft](https://github.com/CartoDB/Windshaft) and all dependencies
+* [Windshaft](https://github.com/CartoDB/Windshaft).
 * Canadensys [tile-server](https://github.com/Canadensys/tile-server), simple project to use Windshaft.
 
-For complete procedure, please refer to [Windshaft Setup](https://github.com/Canadensys/canadensys-explorer/wiki/Windshaft-Setup) section.
+For complete procedure, please refer to [Windshaft Setup](https://github.com/WingLongitude/explorer/wiki/Windshaft-Setup) section.
 
 Tested with node.js version **0.10**.
 
