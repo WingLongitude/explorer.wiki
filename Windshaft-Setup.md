@@ -2,14 +2,14 @@ The tile server used by the Explorer to render all the points is [Windshaft](htt
 
 ## Mapnik
 
-Installation from Mapnik : https://github.com/mapnik/mapnik/wiki/Mapnik-Installation
-
 On Ubuntu platform:
 ```bash
 sudo add-apt-repository ppa:mapnik/v2.2.0
 sudo apt-get update
 sudo apt-get install libmapnik-dev
 ```
+
+For other platforms, see Installation from Mapnik : https://github.com/mapnik/mapnik/wiki/Mapnik-Installation
 
 ## Node.js
 Tested with node.js version 0.10
