@@ -33,13 +33,21 @@ Windshaft uses Redis to keep tiles styling
 sudo apt-get install redis-server
 ```
 
-## Windshaft
+## Tile Server
 Required packages:
 ```bash
 sudo apt-get install pkg-config libcairo2-dev libjpeg8-dev libgif-dev
 ```
-
-From the folder you want to install node.js applications:
+1. Clone Canadensys [tile-server](https://github.com/Canadensys/tile-server).
+1. Inside the 'tile-server' folder:
 ```bash
 npm install windshaft
 ```
+1. Edit the file `config.json` to access your database.
+1. Start the application : 
+```bash
+node tile-server.js
+```
+
+
+
