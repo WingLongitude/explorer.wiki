@@ -41,7 +41,7 @@ sudo apt-get install pkg-config libcairo2-dev libjpeg8-dev libgif-dev
 * Clone Canadensys [tile-server](https://github.com/Canadensys/tile-server).
 * Inside the 'tile-server' folder:
 ```bash
-npm install windshaft
+npm install
 ```
 * Edit the file `config.json` to access your database.
 * Start the application : 
