@@ -19,7 +19,7 @@ See how to setup the source code in the [Source setup](SourceSetup) section.
 For complete procedure, please refer to [PostgreSQL Setup](https://github.com/WingLongitude/liger-data-access/wiki/PostgreSQL-Setup) section of the 'liger-data-access' project.
 
 ## Generated file setup
-See [Download-Results-Setup](https://github.com/WingLongitude/explorer/wiki/Download-Results-Setup)
+See [Download Results Setup](https://github.com/WingLongitude/explorer/wiki/Download-Results-Setup) section.
 
 ## Configurations
 1. Create the file `config/production/portal-config.properties` based on the `portal-config.properties.example` file.
