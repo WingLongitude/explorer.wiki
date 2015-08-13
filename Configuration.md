@@ -6,3 +6,6 @@ The config/production/version.properties file is used to store the version of th
 Enable the logging, this might be useful if the application is not working as expected. Create the file src/main/resources/log4j.properties based on the log4j.properties.example file.
 
 # Associated Sequences URL
+
+
+* back to [Installation-Guide](Installation-Guide)
