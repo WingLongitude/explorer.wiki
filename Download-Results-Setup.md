@@ -1,4 +1,4 @@
-The Explorer permits downloads as DarwinCore Archives for the results of queries.
+The Explorer permits [downloads as DarwinCore Archives](Download-Result) for the results of queries.
 To enable this feature in your installation you need to follow these steps.
 
 * Create a folder in your filesystem to keep the generated content. The system user running Tomcat must have write access to this folder.
