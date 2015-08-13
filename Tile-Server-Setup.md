@@ -1,1 +1,0 @@
-For more information about setting up the [tile-server](https://github.com/WingLongitude/tile-server/), please follow the [Setup page](https://github.com/WingLongitude/tile-server/wiki/Setup) in the project's wiki.
