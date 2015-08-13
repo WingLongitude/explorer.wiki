@@ -8,4 +8,4 @@ Enable the logging, this might be useful if the application is not working as ex
 # Associated Sequences URL
 
 
-* back to [Installation-Guide](Installation-Guide)
+back to [Installation-Guide](Installation-Guide)
