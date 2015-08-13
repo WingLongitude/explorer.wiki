@@ -9,7 +9,7 @@ In order to properly install the Explorer, you must install and configure the fo
 * [Postgis 2.1](http://postgis.net/)
 
 ## Map support
-Please refer to [Tile Server Setup](https://github.com/WingLongitude/explorer/wiki/Tile-Server-Setup) section.
+Please refer to [Tile Server Setup](https://github.com/WingLongitude/tile-server/wiki/Setup) section of the [tile server](https://github.com/WingLongitude/tile-server) project.
 
 # Explorer setup
 ## Source
