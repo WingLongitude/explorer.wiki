@@ -33,3 +33,5 @@ Folder in which generated content (download) should be stored. This should match
 Public facing URL allowing access to generated content. This should be the full URL matching what is used in the Apache configuration. In our example it would be `http://my.cooldomain.net/downloads/`.
 ### `searchServiceConfig.emailFrom`
 Email address used in `From:` for email messages.
+
+back to [Installation Guide](Installation-Guide)
