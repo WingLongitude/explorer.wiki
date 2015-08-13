@@ -37,3 +37,4 @@ The configuration files are taken from `config/production` folder.
 gradle clean buildProduction
 ```
 
+back to [Installation Guide](Installation-Guide)
